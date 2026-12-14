@@ -38,9 +38,9 @@ AuthService.interceptors.response.use(
 
 // ---------------- AUTH OBJECT ----------------
 
-let Auth = {
-
   // ---------------- LOGIN ----------------
+
+let Auth = {
 
   async login(email, password) {
     try {
